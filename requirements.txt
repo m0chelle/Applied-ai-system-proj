@@ -1,0 +1,12 @@
+
+streamlit>=1.30
+pytest>=7.0
+
+
+pet care management system (extension of PawPal) renamed> PawPal Premium
+Alongside an integrated scheduler, task manager, and info about the pet; it will be 
+able to diagnose the pet with a condition / suggest treatment
+
+This is not a replacement for a doctor rather an evolution of the app
+I made prior with RAG and simple diagnoses
+

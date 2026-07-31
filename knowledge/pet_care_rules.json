@@ -1,0 +1,85 @@
+{
+  "care_rules": {
+    "heartworm_pill": {
+      "display": "Heartworm prevention pill",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 0,
+      "interactions": [],
+      "severity": "mild",
+      "note": "Give with a meal so it is less likely to upset the stomach."
+    },
+    "insulin": {
+      "display": "Insulin injection",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 12,
+      "interactions": [],
+      "severity": "moderate",
+      "note": "Give with food, about every 12 hours. Doses must stay evenly spaced to keep blood sugar stable."
+    },
+    "thyroid_med": {
+      "display": "Thyroid medication",
+      "with_food": false,
+      "empty_stomach": true,
+      "min_spacing_hours": 4,
+      "interactions": ["calcium_supplement", "antibiotic"],
+      "severity": "moderate",
+      "note": "Give on an empty stomach. Keep at least 4 hours away from food, calcium, or antibiotics, which block absorption."
+    },
+    "antibiotic": {
+      "display": "Antibiotic",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 4,
+      "interactions": ["thyroid_med", "calcium_supplement"],
+      "severity": "moderate",
+      "note": "Give with food; keep ~4 hours from thyroid meds and calcium so it absorbs properly."
+    },
+    "calcium_supplement": {
+      "display": "Calcium / joint supplement",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 4,
+      "interactions": ["thyroid_med", "antibiotic"],
+      "severity": "mild",
+      "note": "Give with food. Keep away from thyroid meds and antibiotics by ~4 hours."
+    },
+    "flea_treatment": {
+      "display": "Topical flea treatment",
+      "with_food": false,
+      "empty_stomach": false,
+      "min_spacing_hours": 0,
+      "interactions": ["bath"],
+      "severity": "moderate",
+      "note": "Do not bathe the pet within 48 hours - bathing washes the treatment off before it works."
+    },
+    "bath": {
+      "display": "Bath / grooming",
+      "with_food": false,
+      "empty_stomach": false,
+      "min_spacing_hours": 0,
+      "interactions": ["flea_treatment"],
+      "severity": "moderate",
+      "note": "Avoid within 48 hours of a topical flea treatment."
+    },
+    "nsaid": {
+      "display": "Anti-inflammatory (NSAID)",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 0,
+      "interactions": ["steroid"],
+      "severity": "severe",
+      "note": "Give with food. NEVER combine with a steroid - together they can cause serious stomach bleeding. Flag for vet review."
+    },
+    "steroid": {
+      "display": "Steroid (e.g. prednisone)",
+      "with_food": true,
+      "empty_stomach": false,
+      "min_spacing_hours": 0,
+      "interactions": ["nsaid"],
+      "severity": "severe",
+      "note": "Give with food. NEVER combine with an NSAID - risk of serious stomach bleeding. Flag for vet review."
+    }
+  }
+}

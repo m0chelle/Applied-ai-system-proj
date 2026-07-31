@@ -1,0 +1,9 @@
+flowchart TD
+    A[User / Owner Input] --> B[Streamlit UI]
+    B --> C[Owner / Pet / Task Domain Model]
+    C --> D[Scheduler]
+    D --> E[Conflict Detection]
+    D --> F[Care Knowledge Retrieval]
+    F --> G[Planning Explanation]
+    E --> G
+    G --> H[Daily Schedule Output]
